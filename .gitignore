@@ -1,0 +1,5 @@
+# File sistem & editor yang tidak perlu ikut ke GitHub
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
